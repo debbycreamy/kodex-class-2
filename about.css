@@ -1,0 +1,264 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+nav{
+    width: 100%;
+    height: 60px;
+    background-color:#242424;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.list1{
+    display: flex;
+    gap: 20px;
+}
+.list2{
+    border: none;
+    background-color: #242424;
+    color: white;
+}
+
+a{
+    color: white;         
+    text-decoration: none;
+}
+button{
+    width: 100px;
+    height: 30px;
+    background-color:rgb(196, 10, 125);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+span{
+    color:#e68815 ;
+    font-size: xx-large;
+    font-weight: 700;
+    display: inline-block;
+    margin-bottom: 20px;
+    margin-top: 10px;
+}
+.container1{
+    display:flex;
+    gap: 20rem;
+    height: 50vh;
+    margin-top: 60px;
+}
+img{
+    border-radius: 10px;
+}
+.text{
+    margin-left: 50px;
+    top: 40;
+    margin-top: 6rem;
+}
+iframe{
+    background-color: black;
+    padding: 1rem;
+}
+.container3{
+    height:100vh;
+    display:flex;
+}
+.container3-child1{
+    background-color: #242424;
+    color: white;
+    padding: 8rem;
+    border-radius: 10px;
+    width: 45%;
+    height: 60%;
+    margin-left: 3%;
+    margin-top: 5%;
+    scroll-padding-block: 2rem;
+}
+.container3-child2{
+    width: 50%;
+    height: 60%;
+    margin-left: 3%;
+    margin-top: 5%;
+    display: grid;
+    padding-inline: 4rem;
+    padding-block: 7rem;
+}
+form{
+     display: grid;
+    /* grid-template-columns: repeat(2, 1fr); */
+    /* grid-template-rows: repeat(2, 1fr); */
+    position: relative;
+    top: -40px;
+    gap: 0.5rem;
+    grid-template-columns: 45% 50%;
+     
+}
+.mess{
+    display: grid;
+    grid-column: 1/3;
+    border: none;
+}
+input,
+textarea {
+    padding: 0.5rem;
+    background-color: #f9f1e8;
+    border-radius: 4px;
+    border:1px solid black;  
+}
+.contact{
+    position: relative;
+    top: -5rem;
+}
+.contactform{
+    margin-bottom: 10px;
+}
+#submit {
+    background-color: black !important;
+    color: white important;
+     justify-self: end; 
+     grid-column: 2/3;
+     border-radius: 2px;
+}
+.container4{
+    background-color:#242424;
+    color: white;
+    display: flex;
+    height: 70vh;
+    gap: 2rem;
+    padding-top: 9rem;
+    padding-inline: 6rem;
+    line-height: 1.5; 
+}
+.container4-child1{
+    position: relative;
+    top: -4rem;
+}
+.line{
+    width: 100%;
+    height: 2px;
+    background-color: white;
+    
+}
+.container5{
+    background-color: #242424;
+    height: 20vh;
+    
+}
+.text-cente{
+color:orange;
+padding-left: 40px;
+    padding-top: 30px; 
+}
+.icons{
+    display: flex;
+    gap: 1rem;
+    justify-content: end;
+}
+.menu-btn {
+    display: none;
+}
+@media (max-width: 640px) {
+  nav {
+    display: flex;
+    height: 10 ;
+    padding-inline: 1.3rem;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
+  .image {
+    width: 20%;
+    display: flex;
+    position:fixed; 
+  }
+  img{
+   width: 100%;
+    height: auto;
+    max-width: 300px;
+    margin: 0 auto;
+    display: flex;
+    position: relative;
+    top: -20rem; 
+  }
+  .text {
+    position: relative;
+    top: 10rem;
+  }
+  .list1 {
+    display: none;
+
+  }
+  .menu-btn{
+    display: flex !important;
+    cursor: pointer;
+    height: 30px;
+    width: 30px;
+    
+  }
+  .container1 {
+    flex-direction: column;
+    gap: 2rem;
+    height: auto;
+    margin-top: 2rem;
+  }
+
+  .container3 {
+    flex-direction: column;
+    height: auto;
+  }
+   .container3-child1,
+  .container3-child2 {
+    width: 100%;
+    height: auto;
+    margin-left: 0;
+    margin-top: 1rem;
+    padding: 2rem 1rem;
+  } 
+  .container3-child1 {
+    padding: 2rem 1rem;
+  }
+  .container3-child2 {
+    padding: 2rem 1rem;
+  }
+  form {
+    grid-template-columns: 1fr;
+    padding: 0;
+    top: 0;
+  }
+  .container4 {
+    flex-direction: column;
+    height: auto;
+    gap: 1rem;
+    padding: 2rem 1rem;
+    text-align: center;
+  }
+  .container4-child1 {
+    top: 0;
+    margin-bottom: 1rem;
+  }
+  .line {
+    height: 1px;
+    background-color: #fff;
+    margin: 1rem 0;
+  }
+  .container5 {
+    height: auto;
+    padding: 1rem 0;
+  }
+  .text-cente {
+    padding-left: 0;
+    padding-top: 1rem;
+    text-align: center;
+  }
+  .icons {
+    justify-content: center;
+    gap: 0.5rem;
+  }
+  img {
+    width: 100% !important;
+    height: auto;
+    max-width: px;
+    margin: 0 auto;
+    display: block;
+  }
+}
