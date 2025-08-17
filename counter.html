@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="counter.css">
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+    rel="stylesheet"
+/>
+</head>
+<body>
+<div class="center">
+    <h1>Click the Button!</h1>
+    <p id="number">0</p>
+    <div class="button-row">
+    <button onclick="increasecount()">+</button>
+    <button onclick="decreasecount()">-</button>
+    <button onclick="resetcount()">Reset</button>
+    <button onclick="startAutoIncrementBy2()">+Auto</button>
+<!-- classs2 -->
+<!-- <h2>theme toggle</h2> -->
+    <!-- <button id="settheme"><i class="ri-sun-line"></i></button> -->
+    <button id="theme-toggle"><i id="theme-icon" class="ri-sun-line"></i></button>
+</div>
+
+<!-- java linking -->
+<script src="./counter.js"></script>
+</body>
+</html>

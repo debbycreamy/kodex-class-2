@@ -4,85 +4,331 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="./output.css" rel="stylesheet">
+    <!-- <link href="output.css" rel="stylesheet"> -->
     <title>kodexx</title>
+    
     <link rel="shortcut icon" href="/img/chelsea.png" type="">
     <link
     href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
     rel="stylesheet"
 />
-
+<script src="https://cdn.tailwindcss.com"></script>
 </head>
 
 <body>
 
-<button class="absolute top-4 left-4 text-white text-3xl z-50 ">
+<!-- <button class="absolute top-4 left-4 text-white text-3xl z-50 "> -->
     <!-- This button is for mobile navigation -->
-    <!-- You can add JavaScript to toggle the navigation menu -->
-<!-- <i class=" ri-menu-line  lg:hidden "></i> -->
-</button>
+    <!-- <i class=" ri-menu-line  lg:hidden "></i> -->
+<!-- </button> -->
 
     
 
-    <nav class=" bg-black text-white flex items-center justify-between px-6 py-4 w-full">
+    <nav class=" bg-[#242424] text-white flex items-center justify-between px-6 py-4 w-full">
         <div>
             <a href=""><img src="/img/kodexafricaLogo.png" alt="" width="80"></a>
         </div>
         <div class="flex items-center gap-4">
             
             <a href="./index.html">Home</a>
-            <a  href="../about.html">About Us</a>
-            <select name="" id="" class=" text-white">
+            <a  href="">About Us</a>
+            <select name="" id="" class="bg-black text-white">
                 <option value="">Our subsidiaries</option>
                 <option value="">Kodex Academy</option>
                 <option value="">Kodex Build</option>
                 <option value="">The SpaceNg</option>
             </select>
-            <button class="bg-pink-500 text-white px-3 py-1 rounded">Register</button>
+            <a href="../about.html">Contact Us</a>
+            <a href="./register.html"><button class="bg-pink-500 text-white px-3 py-1 rounded">Register</button></a>
             <button class="bg-pink-500 text-white px-3 py-1 rounded">Login</button>
         </div>
     </nav>
 
-
-
-    <!-- <div class="bg-[#fae6cd] w-[50vw] h-[50vh] absolute top-50 left-100 ">
-      <div class="my-10 mx-10 flex flex-col ">
-        <p class="font-bold text-center text-2xl">Welcome Back</p>
-
-        <form action="">
-          <label class="font-medium mt-6 " for="email">E-mail:</label><br>
-          <input class="border-2 w-full h-10  mb-10 px-3 rounded-2xl" type="email" placeholder="enter your email"><br>
-
-          <label class="font-medium mt-6 " for="password">Password:</label><br>
-          <input class="border-2 w-full h-10  mb-10 px-3 rounded-2xl" type="password" name="" id="" placeholder="enter your password">
-
-          <button class=" px-8 py-3 rounded-3xl bg-[#1b1b1b] text-white relative left-[14rem] bottom-7 ">Login</button>
-        </form>
-
-        
-      </div> -->
-
-
-
-
-    <div style="background-image: url('/img/first_slide\ copy.png'); background-size: cover; background-position: center;" class="relative w-full h-screen">
-        <!-- The image is set as a background -->
+<!-- first container -->
+    <div style="background-image: url('./img/first_slide\ copy.png'); background-size: cover; background-position: center;" class="relative w-full h-screen ">
         <!-- <img src="/img/first_slide copy.png" class="w-full" alt=""> -->
         <div class="absolute inset-0 bg-black/60"></div>
-        <div class="absolute top-[5rem] left-1/2  -translate-x-1/2 text-center  ">
+        <div class="absolute top-[5rem] left-1/2  -translate-x-1/2 text-center   ">
             <h1 class="text-5xl text-amber-50 font-extrabold   ">Igniting Digital <span
-                    class="text-amber-500">Transformation</span> & Solutions Across Africa.</h1>
+                    class="text-amber-500 ">Transformation</span> & Solutions Across Africa.</h1>
             <p class="text-amber-50  mt-10 font-medium ">We partner with businesses and organizations to develop custom
                 digital solutions that streamline processes, enhance efficiency, and improve customer experiences.</p>
-            <button class=" text-white px-3 py-1 rounded mt-4 sm:bg-blue-800 bg-amber-600 ">Get In Touch</button>
+            <button class=" text-white px-3 py-1 rounded mt-4   bg-blue-500 sm:bg-amber-600">Get In Touch</button>
+        
         </div>
     </div>
+<!-- second container -->
+ <div class="w-full h-screen flex  items-center justify-center flex-col ">
+     <p class="text-center text-4xl font-bold text-amber-700 py-10 ">Our <span class="text-amber-900">App</span><span class="text-amber-950">roach</span></p>
+
+ <div class="flex items-center justify-center gap-2 mx-10 ">
+
+ <div class="bg-gray-600 w-1/3 p-6 rounded-2xl text-white mr-10 ml-5">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="60" height="60" class="rounded-full bg-white p-4 mb-6 mt-3"  fill="rgba(0,0,0,1)"><path d="M11.8611 2.39057C12.8495 1.73163 14.1336 1.71797 15.1358 2.35573L19.291 4.99994H20.9998C21.5521 4.99994 21.9998 5.44766 21.9998 5.99994V14.9999C21.9998 15.5522 21.5521 15.9999 20.9998 15.9999H19.4801C19.5396 16.9472 19.0933 17.9102 18.1955 18.4489L13.1021 21.505C12.4591 21.8907 11.6609 21.8817 11.0314 21.4974C10.3311 22.1167 9.2531 22.1849 8.47104 21.5704L3.33028 17.5312C2.56387 16.9291 2.37006 15.9003 2.76579 15.0847C2.28248 14.7057 2 14.1254 2 13.5109V6C2 5.44772 2.44772 5 3 5H7.94693L11.8611 2.39057ZM4.17264 13.6452L4.86467 13.0397C6.09488 11.9632 7.96042 12.0698 9.06001 13.2794L11.7622 16.2518C12.6317 17.2083 12.7903 18.6135 12.1579 19.739L17.1665 16.7339C17.4479 16.5651 17.5497 16.2276 17.4448 15.9433L13.0177 9.74551C12.769 9.39736 12.3264 9.24598 11.9166 9.36892L9.43135 10.1145C8.37425 10.4316 7.22838 10.1427 6.44799 9.36235L6.15522 9.06958C5.58721 8.50157 5.44032 7.69318 5.67935 7H4V13.5109L4.17264 13.6452ZM14.0621 4.04306C13.728 3.83047 13.3 3.83502 12.9705 4.05467L7.56943 7.65537L7.8622 7.94814C8.12233 8.20827 8.50429 8.30456 8.85666 8.19885L11.3419 7.45327C12.5713 7.08445 13.8992 7.53859 14.6452 8.58303L18.5144 13.9999H19.9998V6.99994H19.291C18.9106 6.99994 18.5381 6.89148 18.2172 6.68727L14.0621 4.04306ZM6.18168 14.5448L4.56593 15.9586L9.70669 19.9978L10.4106 18.7659C10.6256 18.3897 10.5738 17.9178 10.2823 17.5971L7.58013 14.6247C7.2136 14.2215 6.59175 14.186 6.18168 14.5448Z"></path></svg>
+    <!-- <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="70" height="70" class="bg-white  rounded-4xl  " fill="rgba)"><path d="M11.8611 2.39057C12.8495 1.73163 14.1336 1.71797 15.1358 2.35573L19.291 4.99994H20.9998C21.5521 4.99994 21.9998 5.44766 21.9998 5.99994V14.9999C21.9998 15.5522 21.5521 15.9999 20.9998 15.9999H19.4801C19.5396 16.9472 19.0933 17.9102 18.1955 18.4489L13.1021 21.505C12.4591 21.8907 11.6609 21.8817 11.0314 21.4974C10.3311 22.1167 9.2531 22.1849 8.47104 21.5704L3.33028 17.5312C2.56387 16.9291 2.37006 15.9003 2.76579 15.0847C2.28248 14.7057 2 14.1254 2 13.5109V6C2 5.44772 2.44772 5 3 5H7.94693L11.8611 2.39057ZM4.17264 13.6452L4.86467 13.0397C6.09488 11.9632 7.96042 12.0698 9.06001 13.2794L11.7622 16.2518C12.6317 17.2083 12.7903 18.6135 12.1579 19.739L17.1665 16.7339C17.4479 16.5651 17.5497 16.2276 17.4448 15.9433L13.0177 9.74551C12.769 9.39736 12.3264 9.24598 11.9166 9.36892L9.43135 10.1145C8.37425 10.4316 7.22838 10.1427 6.44799 9.36235L6.15522 9.06958C5.58721 8.50157 5.44032 7.69318 5.67935 7H4V13.5109L4.17264 13.6452ZM14.0621 4.04306C13.728 3.83047 13.3 3.83502 12.9705 4.05467L7.56943 7.65537L7.8622 7.94814C8.12233 8.20827 8.50429 8.30456 8.85666 8.19885L11.3419 7.45327C12.5713 7.08445 13.8992 7.53859 14.6452 8.58303L18.5144 13.9999H19.9998V6.99994H19.291C18.9106 6.99994 18.5381 6.89148 18.2172 6.68727L14.0621 4.04306ZM6.18168 14.5448L4.56593 15.9586L9.70669 19.9978L10.4106 18.7659C10.6256 18.3897 10.5738 17.9178 10.2823 17.5971L7.58013 14.6247C7.2136 14.2215 6.59175 14.186 6.18168 14.5448Z"></path></svg> -->
+    <p class="font-bold py-4 ">Partnerships & Collaborations</p>
+    <p>We leverage strategic partnerships and collaborations in building the next generation of Africa’s Innovators.</p>
+ </div>
+
+ <div class="bg-gray-600 w-1/3  p-6 rounded-2xl text-white mr-10 ml-10">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="60" height="60" class="rounded-full bg-white p-4 mb-6 mt-3" fill="rgba(0,0,0,1)"><path d="M12 11C14.7614 11 17 13.2386 17 16V22H15V16C15 14.4023 13.7511 13.0963 12.1763 13.0051L12 13C10.4023 13 9.09634 14.2489 9.00509 15.8237L9 16V22H7V16C7 13.2386 9.23858 11 12 11ZM5.5 14C5.77885 14 6.05009 14.0326 6.3101 14.0942C6.14202 14.594 6.03873 15.122 6.00896 15.6693L6 16L6.0007 16.0856C5.88757 16.0456 5.76821 16.0187 5.64446 16.0069L5.5 16C4.7203 16 4.07955 16.5949 4.00687 17.3555L4 17.5V22H2V17.5C2 15.567 3.567 14 5.5 14ZM18.5 14C20.433 14 22 15.567 22 17.5V22H20V17.5C20 16.7203 19.4051 16.0796 18.6445 16.0069L18.5 16C18.3248 16 18.1566 16.03 18.0003 16.0852L18 16C18 15.3343 17.8916 14.694 17.6915 14.0956C17.9499 14.0326 18.2211 14 18.5 14ZM5.5 8C6.88071 8 8 9.11929 8 10.5C8 11.8807 6.88071 13 5.5 13C4.11929 13 3 11.8807 3 10.5C3 9.11929 4.11929 8 5.5 8ZM18.5 8C19.8807 8 21 9.11929 21 10.5C21 11.8807 19.8807 13 18.5 13C17.1193 13 16 11.8807 16 10.5C16 9.11929 17.1193 8 18.5 8ZM5.5 10C5.22386 10 5 10.2239 5 10.5C5 10.7761 5.22386 11 5.5 11C5.77614 11 6 10.7761 6 10.5C6 10.2239 5.77614 10 5.5 10ZM18.5 10C18.2239 10 18 10.2239 18 10.5C18 10.7761 18.2239 11 18.5 11C18.7761 11 19 10.7761 19 10.5C19 10.2239 18.7761 10 18.5 10ZM12 2C14.2091 2 16 3.79086 16 6C16 8.20914 14.2091 10 12 10C9.79086 10 8 8.20914 8 6C8 3.79086 9.79086 2 12 2ZM12 4C10.8954 4 10 4.89543 10 6C10 7.10457 10.8954 8 12 8C13.1046 8 14 7.10457 14 6C14 4.89543 13.1046 4 12 4Z"></path></svg>
+    <p class="font-bold py-4 ">Community of Problem Solvers</p>
+    <p>Through our pair-peer learning model, we build a community of problem solvers.</p>
+ </div>
+
+ <div class="bg-gray-600  p-6 w-1/3  rounded-2xl text-white mr-10 ml-10">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="60" height="60" class=" rounded-full bg-white p-4 mb-4 mt-2 fill="rgba(0,0,0,1)"><path d="M5 3V19H21V21H3V3H5ZM20.2929 6.29289L21.7071 7.70711L16 13.4142L13 10.415L8.70711 14.7071L7.29289 13.2929L13 7.58579L16 10.585L20.2929 6.29289Z"></path></svg>
+    <p class="font-bold py-4">Delivery of Satisfying Services</p>
+    <p>By interpreting our client’s vision, we deliver satisfying services that yield business growth and increases their scope of influence.</p>
+ </div>
+
+</div>
+ </div>
+
+ <!-- third container -->
+  <div class="w-full h-screen bg-[#242424]">
+<div class="px-10 flex pt-20">
+    <div class="w-2/4 ">
+<div class="w-2/3 h-54 bg-[#f6ce9e] rounded-2xl p-6 -rotate-6">
+    <p>Our Vision</p>
+    <p>To be the driving force behind Africa's tech ecosystem, fostering innovation, knowledge sharing, and technological advancement to empower individuals and businesses, ultimately propelling Africa into a global technology leader.</p>
+</div>
+<div class="w-2/3 h-50  bg-white relative rounded-2xl p-6 ml-10 rotate-6 top-58 right-85 ">
+    <p>Our Mission</p>
+    <p>To harness the power of technology in transforming lives and businesses across the African continent. We are dedicated to achieving this through our Kodex Academy, Kodex Build & the SpaceNg.</p>
+</div>
+    </div>
+  <div class="w-2/4 text-white ">
+<p class="text-amber-500 pb-5">BREAKING THE  BARRIER TO TECH</p>
+<p class="text-5xl font-bold pb-5">Empowering Through <span class="text-amber-500">Tech Inclusion</span> and <span class="text-amber-500">Accessibility</span></p>
+<p class="tracking-wider ">We are committed to assisting people in overcoming obstacles that can make entering the tech industry challenging. We know that newcomers to tech encounter difficulties, so we put in the effort to simplify things. We provide accessible training, mentorship, and a welcoming community to ensure that anyone can participate, regardless of their financial situation, resources, or connections.</p>
+  </div>
+
+  </div> 
+</div>
+
+<!-- fourth container -->
+ <div class="w-full h-screen ">
+    <div class="flex items-center justify-center gap-2 mt-40 mx-10 ">
+<div class=" bg-[#fae6cd] rounded-2xl w-1/3 p-5">
+    <p class="font-bold text-center py-5">Kodex Academy</p>
+    <p>Kodex Academy Provides an Extensive selection of courses covering full-stack web development, mobile app development, UI/UX design, and data analysis.</p>
+    <button class="bg-[#e68815] text-white rounded py-3 px-8 my-10 mx-auto block">Learn More</button>
+</div>
+
+<div class=" bg-[#fae6cd] rounded-2xl w-1/3 ml-10 mr-10 p-5">
+    <p class="font-bold text-center py-5">Kodex Build</p>
+    <p>Kodex Build operates as a complete development studio, delivering cutting-edge product development services to both corporate clients and individuals.</p>
+    <button class="bg-[#e68815] text-white rounded py-3 px-8 my-10 mx-auto block">Learn More</button>
+</div>
+
+<div class=" bg-[#fae6cd] rounded-2xl w-1/3 p-5">
+    <p class="font-bold text-center py-5">The Space NG</p>
+    <p>The Space NG aims at establishing an environment and community that fosters collaboration, connecting entrepreneurs, professionals, and creatives while offering growth opportunities</p>
+    <button class="bg-[#e68815] text-white rounded py-3 px-8 my-10 mx-auto block">Learn More</button>
+</div>
+</div>
+ </div>
+
+ <!-- fifth container -->
+  <div class="">
+<p class="text-amber-500 text-center text-4xl font-bold py-10">We've Got All the Skills You Need</p>
+<div class="flex ">
+<div class="w-full h-screen mx-15 gap-4 px-10 pt-5">
+    <p class="text-black text-5xl font-bold py-10 ">Helping <span class="text-amber-500">Africa's</span> Bright <br> <span class="text-amber-500">Tech</span> Minds Thrive</p>
+    <p class="text-black tracking-wider ">Here at Kodex Africa, we have a crucial role in supporting Africa's tech- <br>
+savvy talents. We offer a wide range of programs aimed at nurturing <br>
+valuable, long-lasting skills. Through scholarships and financial <br>
+assistance, we make sure that financial challenges don't stand in the <br> 
+way of quality education. We focus on skill-building, offering coding <br> 
+bootcamps and workshops that prepare aspiring tech professionals<br>
+with highly sought-after expertise.<br>
+Mentorship is at the heart of our approach, connecting emerging tech<br>
+talents with experienced professionals who provide guidance and <br>
+networking opportunities. <br>
+In summary, our versatile strategy encompasses education, skill <br>
+development, mentorship, and entrepreneurship. We empower Africa's <br>
+tech enthusiasts to thrive, innovate, and cultivate skills that stand the <br>
+test of time. This, in turn, contributes to sustainable development and <br>
+enhances Africa's influence in the global tech community.</p>
+<button class="bg-[#e68815] text-white rounded py-3 px-8 my-10 ">Apply Now</button>
+</div>
+
+<div>
+    <img class="pr-10 pt-10" src="https://kodexafrica.com/new/img/skillsets.png" alt="Skillsets" width="100%"/>
+</div>
+</div>
+  </div>
+
+  <!-- sixth container -->
+   <div class="w-full h-screen bg-[#242424]">
+    <div class="flex mt-40 mx-10">
+    <div>
+    <img class="mt-20 w-1/2 ml-10 rounded-tl-2xl rounded-br-2xl shadow-amber-500/100"  src="https://kodexafrica.com/new/img/brochure.png" alt="" width="100%">
+    </div>
+
+    <div class="text-white w-1/2 mt-20 ">
+        <p class="font-bold text-4xl text-amber-500"><span class="text-white">Download Our</span> Business <br> Brochure</p>
+        <p>Our business brochure is a captivating and informative document that showcases the essence of our company. With a sleek design, engaging content, and striking visuals, it effectively communicates our mission, products, and services to our target audience. It serves as a powerful tool to introduce our brand and leave a lasting impression on potential clients and partners.</p>
+        <button class="bg-[#e68815] text-white rounded py-2 px-10 my-10 ">Download</button>
+        </div>
+    </div>
+   </div>
+
+<!-- seventh container -->
+<div class="w-full h-full bg-[white] ">
+<div class="flex ml-10">
+<div class="mt-10  ">
+    <img class="border border-black rounded-2xl pr-15"  src="../src/img/Kodex Africa_files/kdpx3.jpeg" alt="" width="55%" height="50%">
+<!-- cant style images come back later -->
+    <img class="border-amber-50 rounded-2xl " src="../src/img/Kodex Africa_files/supportUs.jpeg" alt="" ">
+</div>
+<!-- text -->
+ <div class="w-2/4 bg-[#242424] rounded-2xl mt-10 p-10 text-white mr-15 relative">
+    <svg class="bg-white rounded-full" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="60" height="60" fill="rgba(234,113,46,1)"><path d="M11.8611 2.39057C12.8495 1.73163 14.1336 1.71797 15.1358 2.35573L19.291 4.99994H20.9998C21.5521 4.99994 21.9998 5.44766 21.9998 5.99994V14.9999C21.9998 15.5522 21.5521 15.9999 20.9998 15.9999H19.4801C19.5396 16.9472 19.0933 17.9102 18.1955 18.4489L13.1021 21.505C12.4591 21.8907 11.6609 21.8817 11.0314 21.4974C10.3311 22.1167 9.2531 22.1849 8.47104 21.5704L3.33028 17.5312C2.56387 16.9291 2.37006 15.9003 2.76579 15.0847C2.28248 14.7057 2 14.1254 2 13.5109V6C2 5.44772 2.44772 5 3 5H7.94693L11.8611 2.39057ZM4.17264 13.6452L4.86467 13.0397C6.09488 11.9632 7.96042 12.0698 9.06001 13.2794L11.7622 16.2518C12.6317 17.2083 12.7903 18.6135 12.1579 19.739L17.1665 16.7339C17.4479 16.5651 17.5497 16.2276 17.4448 15.9433L13.0177 9.74551C12.769 9.39736 12.3264 9.24598 11.9166 9.36892L9.43135 10.1145C8.37425 10.4316 7.22838 10.1427 6.44799 9.36235L6.15522 9.06958C5.58721 8.50157 5.44032 7.69318 5.67935 7H4V13.5109L4.17264 13.6452ZM14.0621 4.04306C13.728 3.83047 13.3 3.83502 12.9705 4.05467L7.56943 7.65537L7.8622 7.94814C8.12233 8.20827 8.50429 8.30456 8.85666 8.19885L11.3419 7.45327C12.5713 7.08445 13.8992 7.53859 14.6452 8.58303L18.5144 13.9999H19.9998V6.99994H19.291C18.9106 6.99994 18.5381 6.89148 18.2172 6.68727L14.0621 4.04306ZM6.18168 14.5448L4.56593 15.9586L9.70669 19.9978L10.4106 18.7659C10.6256 18.3897 10.5738 17.9178 10.2823 17.5971L7.58013 14.6247C7.2136 14.2215 6.59175 14.186 6.18168 14.5448Z"></path></svg>
+    <p class=" font-extralight ">Support Us</p>
+    <p class="text-amber-600 text-3xl font-bold py-4">Support the Mission</p>
+    <p>
+        Kodex Africa is on the mission of empowering the bright minds in Africa and drive technological innovation across the continent. Your support is essential in helping us achieve this goal and create a lasting impact. Your financial contributions directly assist our initiatives, which include providing scholarships and funding tech education programs. Every donation, regardless of its size, plays a significant role in advancing our mission.
+        You can also consider volunteering your time and expertise. Your skills can make a meaningful difference by mentoring aspiring tech professionals, participating in educational workshops, or assisting with our various projects. If you represent an organization or business, you can explore partnership opportunities with Kodex Africa. Collaborative efforts have the potential to expand our reach and generate innovative solutions to tech challenges in Africa.
+        Become an advocate for tech education and innovation in Africa. Spread the word about our mission, engage with policymakers, and help raise awareness about the importance of supporting tech talent in the region. Additionally, you can contribute by donating tech equipment or educational materials to enhance our educational programs and resources.
+        By supporting Kodex Africa, you are making an investment in the future of Africa's tech industry and contributing to sustainable development. Join us in empowering the next generation of tech leaders and innovators. Together, we can shape a brighter future for Africa's tech ecosystem.</p>
+    <button class="bg-[#e68815] text-white rounded py-2 px-10 my-10 ">Partner with Us</button>
+ </div>
+</div>
+</div>
+
+<!-- eighth container -->
 
 
+    <p class="font-bold text-4xl text-amber-500 text-center mt-20">TESTIMONIALS</p>
+    <!-- <p class="absolute text-amber-500 -top-10 font-bold font-serif font-extrabold">"</p> -->
+
+    <div class="bg-white flex items-center justify-center h-screen ">
+
+        <div class="w-full max-w-6xl flex items-center justify-between  px-2">
+          
+          <!-- Left Arrow -->
+      <a href="./index.html">
+          <button class="p-1 hover:bg-orange-300 ">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="40" height="50" class="bg-[#f6ce9e]" fill="rgba(255,255,255,1)"><path d="M8 12L14 6V18L8 12Z"></path></svg>
+          </button>
+        </a>
+      
+          <!-- Testimonial Card 1 -->
+
+          <div class="bg-[#f6ce9e] rounded-lg p-4 w-1/3 ">
+            <p class="text-gray-800 text-lg mb-6 pb-5">
+              It was an experience worth having and the opportunity that they gave me to work with an international organization really stood out for me.
+
+              <hr class="border-black">
+            </p>
+            <div class=" border-gray-300 pt-2 flex items-center gap-3">
+              <img src="../src/img/Kodex Africa_files/ken.jpeg" alt="Profile" class="rounded-full " width="50" height="50">
+              <div>
+                <p class="font-semibold">Kenechukwu Nweke</p>
+                <p class="text-gray-600 text-sm">Full Stack Web Dev.</p>
+              </div>
+            </div>
+          </div>
+      
+          <!-- Testimonial Card 2 -->
+          <div class="bg-[#f6ce9e]  p-8 w-1/3  rounded-lg">
+            <p class="text-gray-800 text-lg mb-6">
+              It's was 😎 cool and I still have a great relationship with the community. I mean, they recommend me for jobs 😊
+
+              <hr class="border-black">
+
+              
+            </p>
+            <div class="rounded-2xl  pt-2 flex items-center gap-3 ">
+              <img src="../src/img/Kodex Africa_files/onyedika.jpeg" alt="Profile" class="rounded-full " width="40" height="40">
+              <div>
+                <p class="font-semibold">Onyedika Umeh</p>
+                <p class="text-gray-600 text-sm">Full Stack Web Dev.</p>
+              </div>
+            </div>
+          </div>
+      
+          <!-- Right Arrow -->
+           <a href="./index.html">
+            <button  class="p-1  hover:bg-orange-400">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="40" height="50" class="bg-[#f6ce9e]" fill="rgba(255,255,255,1)"><path d="M16 12L10 18V6L16 12Z"></path></svg>
+              </button>
+           </a>
+    
+      
+        </div>
+      
+    </div>
+<!-- ninth container -->
+
+<div class="w-full h-screen  ">
+    <div class="flex items-center justify-between px-10  flex-col md:flex-row gap-10">
+<!-- text newslletter -->
+ <div class="ml-10">
+    <p class="font-bold text-amber-500 text-4xl pb-5">Subscribe to our Newsletter</p>
+    <p class="pb-4">In this newsletter, we will provide the latest updates and news <br>about technology, startup ideas and business. Hope you like it.</p>
+    <form action="" class="flex items-center mb-2  mt-4">
+        <input type="email" placeholder="Enter your email" class="px-5 py-2 rounded border w-full ">
+    </form>
+    <button class="bg-[#e68815] text-white px-5 py-2 rounded w-full">Subscribe</button>
+ </div>
+
+ <div class="ml-20">
+    <img src="../src/img/Kodex Africa_files/newsletter.png" alt="" width="70%" height="100">
+ </div>
+
+    </div>
+</div>
+<!-- footer -->
+ <div class=" w-full bg-[#242424] text-white pt-20 px-10   relative">
+<div class="flex pb-20 flex-col md:flex-row ">
+    <div class="container4-child1">
+       <img class="kodex" src="../src/img/kodexafricaLogo.png" alt="" width="50%" height="50">
+  <p> At Kodex Africa, we are developing a pipeline of <br> African tech talents equipped with the skills,  support, and network that they need to solve  African problems.</p>
+    </div>
+<div>
+<p class="font-bold">Quick Links </p> <br>
+Home
+About Us 
+Contact Us <br>
+Login <br>
+Terms & Conditions <br>
+Privacy Policy
+</div>
+
+<div>
+   <p class="font-bold">Explore</p> <br>
+Kodex Academy
+Kodex Build
+The SpaceNg
+Career
+</div>
+<div>
+   <p class="font-bold">Contact </p><br>
+   Plot No. A/127 Iyiagu Housing Estate, <br> Awka, Anambra State.
+(+234)9031452508
+support@kodexafrica.com
+</div>
 
 
+   </div>
+<hr class="line p-0 m-0">
+<!-- icons -->
+
+   <p class="text-amber-500 ">© 2024 Kodex Africa. All rights reserved.</p>
+   <div class="icons flex absolute bottom-3 right-2 pt-3 gap-4">
+   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="12" height="12" fill="rgba(255,255,255,1)"><path d="M15.4024 21V14.0344H17.7347L18.0838 11.3265H15.4024V9.59765C15.4024 8.81364 15.62 8.27934 16.7443 8.27934L18.1783 8.27867V5.85676C17.9302 5.82382 17.0791 5.75006 16.0888 5.75006C14.0213 5.75006 12.606 7.01198 12.606 9.32952V11.3265H10.2677V14.0344H12.606V21H4C3.44772 21 3 20.5523 3 20V4C3 3.44772 3.44772 3 4 3H20C20.5523 3 21 3.44772 21 4V20C21 20.5523 20.5523 21 20 21H15.4024Z"></path></svg>
+   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="12" height="12" fill="rgba(255,255,255,1)"><path d="M22.2125 5.65605C21.4491 5.99375 20.6395 6.21555 19.8106 6.31411C20.6839 5.79132 21.3374 4.9689 21.6493 4.00005C20.8287 4.48761 19.9305 4.83077 18.9938 5.01461C18.2031 4.17106 17.098 3.69303 15.9418 3.69434C13.6326 3.69434 11.7597 5.56661 11.7597 7.87683C11.7597 8.20458 11.7973 8.52242 11.8676 8.82909C8.39047 8.65404 5.31007 6.99005 3.24678 4.45941C2.87529 5.09767 2.68005 5.82318 2.68104 6.56167C2.68104 8.01259 3.4196 9.29324 4.54149 10.043C3.87737 10.022 3.22788 9.84264 2.64718 9.51973C2.64654 9.5373 2.64654 9.55487 2.64654 9.57148C2.64654 11.5984 4.08819 13.2892 6.00199 13.6731C5.6428 13.7703 5.27232 13.8194 4.90022 13.8191C4.62997 13.8191 4.36771 13.7942 4.11279 13.7453C4.64531 15.4065 6.18886 16.6159 8.0196 16.6491C6.53813 17.8118 4.70869 18.4426 2.82543 18.4399C2.49212 18.4402 2.15909 18.4205 1.82812 18.3811C3.74004 19.6102 5.96552 20.2625 8.23842 20.2601C15.9316 20.2601 20.138 13.8875 20.138 8.36111C20.138 8.1803 20.1336 7.99886 20.1256 7.81997C20.9443 7.22845 21.651 6.49567 22.2125 5.65605Z"></path></svg>
+   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="12" height="12" fill="rgba(255,255,255,1)"><path d="M18.3362 18.339H15.6707V14.1622C15.6707 13.1662 15.6505 11.8845 14.2817 11.8845C12.892 11.8845 12.6797 12.9683 12.6797 14.0887V18.339H10.0142V9.75H12.5747V10.9207H12.6092C12.967 10.2457 13.837 9.53325 15.1367 9.53325C17.8375 9.53325 18.337 11.3108 18.337 13.6245V18.339H18.3362ZM7.00373 8.57475C6.14573 8.57475 5.45648 7.88025 5.45648 7.026C5.45648 6.1725 6.14648 5.47875 7.00373 5.47875C7.85873 5.47875 8.55173 6.1725 8.55173 7.026C8.55173 7.88025 7.85798 8.57475 7.00373 8.57475ZM8.34023 18.339H5.66723V9.75H8.34023V18.339ZM19.6697 3H4.32923C3.59498 3 3.00098 3.5805 3.00098 4.29675V19.7033C3.00098 20.4202 3.59498 21 4.32923 21H19.6675C20.401 21 21.001 20.4202 21.001 19.7033V4.29675C21.001 3.5805 20.401 3 19.6675 3H19.6697Z"></path></svg>
+   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="12" height="12" fill="rgba(255,255,255,1)"><path d="M12.001 9C10.3436 9 9.00098 10.3431 9.00098 12C9.00098 13.6573 10.3441 15 12.001 15C13.6583 15 15.001 13.6569 15.001 12C15.001 10.3427 13.6579 9 12.001 9ZM12.001 7C14.7614 7 17.001 9.2371 17.001 12C17.001 14.7605 14.7639 17 12.001 17C9.24051 17 7.00098 14.7629 7.00098 12C7.00098 9.23953 9.23808 7 12.001 7ZM18.501 6.74915C18.501 7.43926 17.9402 7.99917 17.251 7.99917C16.5609 7.99917 16.001 7.4384 16.001 6.74915C16.001 6.0599 16.5617 5.5 17.251 5.5C17.9393 5.49913 18.501 6.0599 18.501 6.74915ZM12.001 4C9.5265 4 9.12318 4.00655 7.97227 4.0578C7.18815 4.09461 6.66253 4.20007 6.17416 4.38967C5.74016 4.55799 5.42709 4.75898 5.09352 5.09255C4.75867 5.4274 4.55804 5.73963 4.3904 6.17383C4.20036 6.66332 4.09493 7.18811 4.05878 7.97115C4.00703 9.0752 4.00098 9.46105 4.00098 12C4.00098 14.4745 4.00753 14.8778 4.05877 16.0286C4.0956 16.8124 4.2012 17.3388 4.39034 17.826C4.5591 18.2606 4.7605 18.5744 5.09246 18.9064C5.42863 19.2421 5.74179 19.4434 6.17187 19.6094C6.66619 19.8005 7.19148 19.9061 7.97212 19.9422C9.07618 19.9939 9.46203 20 12.001 20C14.4755 20 14.8788 19.9934 16.0296 19.9422C16.8117 19.9055 17.3385 19.7996 17.827 19.6106C18.2604 19.4423 18.5752 19.2402 18.9074 18.9085C19.2436 18.5718 19.4445 18.2594 19.6107 17.8283C19.8013 17.3358 19.9071 16.8098 19.9432 16.0289C19.9949 14.9248 20.001 14.5389 20.001 12C20.001 9.52552 19.9944 9.12221 19.9432 7.97137C19.9064 7.18906 19.8005 6.66149 19.6113 6.17318C19.4434 5.74038 19.2417 5.42635 18.9084 5.09255C18.573 4.75715 18.2616 4.55693 17.8271 4.38942C17.338 4.19954 16.8124 4.09396 16.0298 4.05781C14.9258 4.00605 14.5399 4 12.001 4ZM12.001 2C14.7176 2 15.0568 2.01 16.1235 2.06C17.1876 2.10917 17.9135 2.2775 18.551 2.525C19.2101 2.77917 19.7668 3.1225 20.3226 3.67833C20.8776 4.23417 21.221 4.7925 21.476 5.45C21.7226 6.08667 21.891 6.81333 21.941 7.8775C21.9885 8.94417 22.001 9.28333 22.001 12C22.001 14.7167 21.991 15.0558 21.941 16.1225C21.8918 17.1867 21.7226 17.9125 21.476 18.55C21.2218 19.2092 20.8776 19.7658 20.3226 20.3217C19.7668 20.8767 19.2076 21.22 18.551 21.475C17.9135 21.7217 17.1876 21.89 16.1235 21.94C15.0568 21.9875 14.7176 22 12.001 22C9.28431 22 8.94514 21.99 7.87848 21.94C6.81431 21.8908 6.08931 21.7217 5.45098 21.475C4.79264 21.2208 4.23514 20.8767 3.67931 20.3217C3.12348 19.7658 2.78098 19.2067 2.52598 18.55C2.27848 17.9125 2.11098 17.1867 2.06098 16.1225C2.01348 15.0558 2.00098 14.7167 2.00098 12C2.00098 9.28333 2.01098 8.94417 2.06098 7.8775C2.11014 6.8125 2.27848 6.0875 2.52598 5.45C2.78014 4.79167 3.12348 4.23417 3.67931 3.67833C4.23514 3.1225 4.79348 2.78 5.45098 2.525C6.08848 2.2775 6.81348 2.11 7.87848 2.06C8.94514 2.0125 9.28431 2 12.001 2Z"></path></svg>
+   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="12" height="12" fill="rgba(255,255,255,1)"><path d="M11.0004 2V8.41396C10.5947 8.33909 10.1768 8.3 9.75039 8.3C5.96724 8.3 2.90039 11.3668 2.90039 15.15C2.90039 18.9332 5.96724 22 9.75039 22C13.5335 22 16.6004 18.9332 16.6004 15.15V11.4136C17.6366 11.8539 18.7662 12.1 20.0005 12.1H21.0005V6.5H20.0005C18.0966 6.5 16.6004 4.96259 16.6004 3V2H11.0004ZM13.0004 4H14.688C15.0818 6.22009 16.7673 7.99607 19.0005 8.4091V10.0282C17.9624 9.87602 17.0253 9.48645 16.1567 8.905L14.6004 7.86327V15.15C14.6004 17.8286 12.429 20 9.75039 20C7.07181 20 4.90039 17.8286 4.90039 15.15C4.90039 12.4714 7.07181 10.3 9.75039 10.3C9.83431 10.3 9.91769 10.3021 10.0005 10.3063V11.9095C9.91795 11.9032 9.83454 11.9 9.75039 11.9C7.95547 11.9 6.50039 13.3551 6.50039 15.15C6.50039 16.9449 7.95547 18.4 9.75039 18.4C11.5453 18.4 13.0004 16.9449 13.0004 15.15C13.0004 11.4334 12.9992 7.71665 13.0004 4ZM8.50039 15.15C8.50039 14.4596 9.06003 13.9 9.75039 13.9C10.4407 13.9 11.0004 14.4596 11.0004 15.15C11.0004 15.8404 10.4407 16.4 9.75039 16.4C9.06003 16.4 8.50039 15.8404 8.50039 15.15Z"></path></svg>
+   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="12" height="12" fill="rgba(255,255,255,1)"><path d="M12.2439 4C12.778 4.00294 14.1143 4.01586 15.5341 4.07273L16.0375 4.09468C17.467 4.16236 18.8953 4.27798 19.6037 4.4755C20.5486 4.74095 21.2913 5.5155 21.5423 6.49732C21.942 8.05641 21.992 11.0994 21.9982 11.8358L21.9991 11.9884L21.9991 11.9991C21.9991 11.9991 21.9991 12.0028 21.9991 12.0099L21.9982 12.1625C21.992 12.8989 21.942 15.9419 21.5423 17.501C21.2878 18.4864 20.5451 19.261 19.6037 19.5228C18.8953 19.7203 17.467 19.8359 16.0375 19.9036L15.5341 19.9255C14.1143 19.9824 12.778 19.9953 12.2439 19.9983L12.0095 19.9991L11.9991 19.9991C11.9991 19.9991 11.9956 19.9991 11.9887 19.9991L11.7545 19.9983C10.6241 19.9921 5.89772 19.941 4.39451 19.5228C3.4496 19.2573 2.70692 18.4828 2.45587 17.501C2.0562 15.9419 2.00624 12.8989 2 12.1625V11.8358C2.00624 11.0994 2.0562 8.05641 2.45587 6.49732C2.7104 5.51186 3.45308 4.73732 4.39451 4.4755C5.89772 4.05723 10.6241 4.00622 11.7545 4H12.2439ZM9.99911 8.49914V15.4991L15.9991 11.9991L9.99911 8.49914Z"></path></svg>
+</div>
 
 
+</div>
 </body>
 
 </html>
